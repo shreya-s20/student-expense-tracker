@@ -1,0 +1,612 @@
+
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+}
+
+h1 {
+    color: #2563eb;
+    font-size: 35px;
+}
+
+p {
+    color: #475569;
+    font-size: 18px;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: white;
+    padding: 20px 60px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Website Logo */
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+/* Link Styling */
+.nav-links a {
+    text-decoration: none;
+    color: #334155;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+    color: #2563eb;
+}
+
+/* Profile Button */
+.profile-btn {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* Homepage Section */
+.home {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #eff6ff;
+}
+
+/* Main Heading */
+.home h1 {
+    font-size: 45px;
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+/* Homepage Paragraph */
+.home p {
+    font-size: 18px;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+/* Get Started Button */
+.start-btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.start-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* Dashboard Section */
+.dashboard {
+    padding: 60px 50px;
+    background-color: #f8fafc;
+    text-align: center;
+}
+
+/* Dashboard Heading */
+.dashboard h2 {
+    font-size: 32px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+/* Dashboard Description */
+.dashboard-text {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+/* Cards Container */
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Individual Card */
+.card {
+    background-color: white;
+    width: 220px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+/* Card Hover Effect */
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* Card Heading */
+.card h3 {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* Card Amount */
+.amount {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+/* Card Description */
+.card span {
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+/* Card Colors */
+.balance-card {
+    border-top: 5px solid #2563eb;
+}
+
+.expense-card {
+    border-top: 5px solid #ef4444;
+}
+
+.budget-card {
+    border-top: 5px solid #f59e0b;
+}
+
+.savings-card {
+    border-top: 5px solid #10b981;
+}
+
+/* Expense Categories Section */
+.categories {
+    padding: 60px 50px;
+    background-color: white;
+    text-align: center;
+}
+
+/* Section Heading */
+.categories h2 {
+    font-size: 32px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+/* Section Description */
+.category-text {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+/* Category Container */
+.category-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Category Card */
+.category-card {
+    background-color: #f8fafc;
+    width: 200px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.category-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
+}
+
+/* Category Icon */
+.category-icon {
+    font-size: 35px;
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Icon Background Colors */
+.food {
+    background-color: #fee2e2;
+}
+
+.transport {
+    background-color: #dbeafe;
+}
+
+.shopping {
+    background-color: #fef3c7;
+}
+
+.education {
+    background-color: #dcfce7;
+}
+
+/* Category Name */
+.category-card h3 {
+    font-size: 17px;
+    color: #334155;
+    margin-bottom: 15px;
+}
+
+/* Category Amount */
+.category-card p {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+/* Recent Transactions Section */
+.transactions {
+    padding: 60px 50px;
+    background-color: #f8fafc;
+    text-align: center;
+}
+
+/* Section Heading */
+.transactions h2 {
+    font-size: 32px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+/* Description */
+.transaction-text {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+/* Table Container */
+.table-container {
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Table Heading */
+th {
+    background-color: #2563eb;
+    color: white;
+    padding: 18px;
+    font-size: 15px;
+}
+
+/* Table Data */
+td {
+    padding: 18px;
+    color: #475569;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 15px;
+}
+
+/* Table Row Hover */
+tbody tr:hover {
+    background-color: #eff6ff;
+}
+
+/* Paid Status */
+.paid {
+    background-color: #dcfce7;
+    color: #15803d;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* Monthly Budget Section */
+.budget {
+    padding: 60px 50px;
+    background-color: white;
+    text-align: center;
+}
+
+/* Budget Heading */
+.budget h2 {
+    font-size: 32px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+/* Budget Description */
+.budget-text {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+/* Budget Container */
+.budget-container {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Budget Card */
+.budget-card {
+    background-color: #f8fafc;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Budget Heading */
+.budget-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.budget-heading h3 {
+    color: #334155;
+    font-size: 18px;
+}
+
+.budget-heading p {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* Progress Bar Background */
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background-color: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+/* Progress Bar */
+.progress {
+    height: 100%;
+    border-radius: 20px;
+}
+
+/* Food Progress */
+.food-progress {
+    width: 50%;
+    background-color: #f97316;
+}
+
+/* Transport Progress */
+.transport-progress {
+    width: 40%;
+    background-color: #2563eb;
+}
+
+/* Education Progress */
+.education-progress {
+    width: 70%;
+    background-color: #10b981;
+}
+
+/* Budget Information */
+.budget-card span {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* About Section */
+.about {
+    padding: 60px 50px;
+    background-color: #eff6ff;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 32px;
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+.about > p {
+    max-width: 750px;
+    margin: 0 auto 40px;
+    color: #64748b;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* About Feature Cards */
+.about-features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.about-box {
+    background-color: white;
+    width: 220px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.about-box:hover {
+    transform: translateY(-6px);
+}
+
+.about-box h3 {
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+.about-box p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/* Contact Section */
+.contact {
+    padding: 60px 30px;
+    background-color: white;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 32px;
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+.contact-text {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.contact-details {
+    background-color: #f8fafc;
+    max-width: 500px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.contact-details p {
+    color: #475569;
+    margin: 15px 0;
+}
+
+
+/* Footer */
+.footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer h3 {
+    color: #60a5fa;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+        padding-left: 0;
+    }
+
+    .home {
+        padding: 70px 20px;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    .dashboard,
+    .categories,
+    .transactions,
+    .budget,
+    .about {
+        padding: 40px 20px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 320px;
+        box-sizing: border-box;
+    }
+
+    .category-card {
+        width: 100%;
+        max-width: 280px;
+        box-sizing: border-box;
+    }
+
+    .about-box {
+        width: 100%;
+        max-width: 280px;
+        box-sizing: border-box;
+    }
+
+    .budget-heading {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .table-container {
+        padding: 10px;
+        overflow-x: auto;
+    }
+
+    th,
+    td {
+        padding: 12px;
+    }
+}

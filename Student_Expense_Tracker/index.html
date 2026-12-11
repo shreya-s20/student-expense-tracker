@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Expense Tracker</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+    
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                SpendWise
+            </div>
+
+            
+<ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#expenses">Dashboard</a></li>
+    <li><a href="#categories">Categories</a></li>
+    <li><a href="#budget">Budget</a></li>
+    <li><a href="#reports">Reports</a></li>
+    <li><a href="#contact">Contact</a></li>
+</ul>
+
+
+            <a href="#profile" class="profile-btn">
+                My Profile
+            </a>
+
+        </nav>
+    </header>
+
+    <!-- Homepage Section -->
+    <section class="home" id="home">
+
+        <h1>Manage Your Money Smartly</h1>
+
+        <p>
+            Track your expenses, manage your budget,
+            and build better financial habits.
+        </p>
+
+        <a href="#expenses" class="start-btn">
+            Get Started
+        </a>
+
+    </section>
+
+</body>
+</html>
+</section>
+
+<!-- Dashboard Section -->
+<section class="dashboard" id="expenses">
+
+    <h2>Financial Overview</h2>
+
+    <p class="dashboard-text">
+        Keep track of your money and spending habits.
+    </p>
+
+    <!-- Summary Cards -->
+    <div class="cards-container">
+
+        <div class="card balance-card">
+            <h3>Total Balance</h3>
+            <p class="amount">₹25,000</p>
+            <span>Available balance</span>
+        </div>
+
+        <div class="card expense-card">
+            <h3>Monthly Expenses</h3>
+            <p class="amount">₹8,500</p>
+            <span>Spent this month</span>
+        </div>
+
+        <div class="card budget-card">
+            <h3>Monthly Budget</h3>
+            <p class="amount">₹15,000</p>
+            <span>Your spending limit</span>
+        </div>
+
+        <div class="card savings-card">
+            <h3>Total Savings</h3>
+            <p class="amount">₹6,500</p>
+            <span>Money saved</span>
+        </div>
+
+    </div>
+
+</section>
+
+</section>
+
+<!-- Expense Categories Section -->
+<section class="categories" id="categories">
+
+    <h2>Expense Categories</h2>
+
+    <p class="category-text">
+        Organize your spending by category.
+    </p>
+
+    <div class="category-container">
+
+        <!-- Food Category -->
+        <div class="category-card">
+            <div class="category-icon food">🍔</div>
+            <h3>Food & Dining</h3>
+            <p>₹2,500</p>
+        </div>
+
+        <!-- Transportation Category -->
+        <div class="category-card">
+            <div class="category-icon transport">🚌</div>
+            <h3>Transportation</h3>
+            <p>₹1,200</p>
+        </div>
+
+        <!-- Shopping Category -->
+        <div class="category-card">
+            <div class="category-icon shopping">🛍️</div>
+            <h3>Shopping</h3>
+            <p>₹2,000</p>
+        </div>
+
+        <!-- Education Category -->
+        <div class="category-card">
+            <div class="category-icon education">📚</div>
+            <h3>Education</h3>
+            <p>₹2,800</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Recent Transactions Section -->
+<section class="transactions" id="reports">
+
+    <h2>Recent Transactions</h2>
+
+    <p class="transaction-text">
+        Keep track of your recent spending.
+    </p>
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Expense</th>
+                    <th>Category</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>28 Nov 2026</td>
+                    <td>College Lunch</td>
+                    <td>Food</td>
+                    <td>₹150</td>
+                    <td><span class="paid">Paid</span></td>
+                </tr>
+
+                <tr>
+                    <td>27 Nov 2026</td>
+                    <td>Bus Ticket</td>
+                    <td>Transport</td>
+                    <td>₹80</td>
+                    <td><span class="paid">Paid</span></td>
+                </tr>
+
+                <tr>
+                    <td>26 Nov 2026</td>
+                    <td>Notebook</td>
+                    <td>Education</td>
+                    <td>₹120</td>
+                    <td><span class="paid">Paid</span></td>
+                </tr>
+
+                <tr>
+                    <td>25 Nov 2026</td>
+                    <td>Shopping</td>
+                    <td>Personal</td>
+                    <td>₹500</td>
+                    <td><span class="paid">Paid</span></td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+</section>
+
+<!-- Monthly Budget Section -->
+<section class="budget" id="budget">
+
+    <h2>Monthly Budget</h2>
+
+    <p class="budget-text">
+        Plan your spending and stay within your budget.
+    </p>
+
+    <div class="budget-container">
+
+        <!-- Food Budget -->
+        <div class="budget-card">
+
+            <div class="budget-heading">
+                <h3>Food & Dining</h3>
+                <p>₹2,500 / ₹5,000</p>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress food-progress"></div>
+            </div>
+
+            <span>50% of budget used</span>
+
+        </div>
+
+        <!-- Transport Budget -->
+        <div class="budget-card">
+
+            <div class="budget-heading">
+                <h3>Transportation</h3>
+                <p>₹1,200 / ₹3,000</p>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress transport-progress"></div>
+            </div>
+
+            <span>40% of budget used</span>
+
+        </div>
+
+        <!-- Education Budget -->
+        <div class="budget-card">
+
+            <div class="budget-heading">
+                <h3>Education</h3>
+                <p>₹2,800 / ₹4,000</p>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress education-progress"></div>
+            </div>
+
+            <span>70% of budget used</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- About Section -->
+<section class="about" id="about">
+
+    <h2>About SpendWise</h2>
+
+    <p>
+        SpendWise is a simple student expense tracker
+        designed to help students manage their daily
+        spending, organize expenses, and plan their
+        monthly budget effectively.
+    </p>
+
+    <div class="about-features">
+
+        <div class="about-box">
+            <h3>Easy Tracking</h3>
+            <p>View and organize your expenses.</p>
+        </div>
+
+        <div class="about-box">
+            <h3>Smart Budgeting</h3>
+            <p>Plan your monthly spending.</p>
+        </div>
+
+        <div class="about-box">
+            <h3>Better Savings</h3>
+            <p>Develop healthy money habits.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p class="contact-text">
+        Have questions about SpendWise?
+        We would love to hear from you.
+    </p>
+
+    <div class="contact-details">
+
+        <p><strong>Email:</strong> spendwise@example.com</p>
+
+        <p><strong>Location:</strong> Tamil Nadu, India</p>
+
+    </div>
+
+</section>
+
+
+<!-- Footer -->
+<footer class="footer">
+
+    <h3>SpendWise</h3>
+
+    <p>
+        Student Expense Tracker
+    </p>
+
+    <p>
+        © 2026 SpendWise. All Rights Reserved.
+    </p>
+
+</footer>
+
